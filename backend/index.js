@@ -6,9 +6,10 @@ const app = express();
 
 app.use(
   cors({
-    origin: function (origin, callback) {
-      callback(null, true);
-    },
+    origin: [
+      "http://localhost:5173",
+      "https://apply-matrix-ai.vercel.app/", // your exact Vercel URL
+    ],
     credentials: true,
   }),
 );
